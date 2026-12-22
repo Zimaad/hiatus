@@ -1,0 +1,682 @@
+{
+ "papers": [
+  {
+   "id": "P1",
+   "title": "Sleep deprivation and memory: A neurobiological perspective",
+   "abstract": "Memory consolidation and the preservation of cognitive function are fundamentally influenced by sleep. Lack of sleep affects synaptic plasticity and neurogenesis, as well as oxidative stress and neuroinflammation, all of which impair memory accuracy, cognitive flexibility, and attention. The behavioural repercussions include decreased learning ability, attentional problems, emotional dysregulation, and heightened vulnerability to false memories. This review examines the neurobiological impact of sleep deprivation on memory and cognition, emphasising how the brain systems performing these functions are disrupted by insufficient sleep. The distinct sleep stages that are in support of declarative, procedural, and emotional memory, drawing on contemporary concepts such as the synaptic homeostasis hypothesis and the active system consolidation theory, were emphasised. We highlighted how sleep deprivation can affect important areas, especially the hippocampus, and cause problems with neurotransmitter systems and immune regulation. Preventative and therapeutic approaches, such as pharmacological supports, behavioural interventions, and the cognitive advantages of recovery sleep and naps, were also enumerated. These insights on how sleep and memory interact are vital for enhancing learning outcomes, mental health, and long-term brain resilience.",
+   "year": 2026,
+   "authors": [
+    "Kehinde Oluwaseyi Adeniji",
+    "Olumayowa Olawumi Igado",
+    "Funmilayo Eniola Olopade",
+    "Omowumi Moromoke Femi-Akinlosotu"
+   ],
+   "url": "https://doi.org/10.1016/j.ibneur.2026.01.010",
+   "source": "OpenAlex",
+   "citations": 10,
+   "venue": "IBRO Neuroscience Reports",
+   "preprint": false
+  },
+  {
+   "id": "P2",
+   "title": "Sleep deprivation affects extinction but not acquisition memory in honeybees",
+   "abstract": "Sleep-like behavior has been studied in honeybees before, but the relationship between sleep and memory formation has not been explored. Here we describe a new approach to address the question if sleep in bees, like in other animals, improves memory consolidation. Restrained bees were observed by a web camera, and their antennal activities were used as indicators of sleep. We found that the bees sleep more during the dark phase of the day compared with the light phase. Sleep phases were characterized by two distinct patterns of antennal activities: symmetrical activity, more prominent during the dark phase; and asymmetrical activity, more common during the light phase. Sleep-deprived bees showed rebound the following day, confirming effective deprivation of sleep. After appetitive conditioning of the bees to various olfactory stimuli, we observed their sleep. Bees conditioned to odor with sugar reward showed lesser sleep compared with bees that were exposed to either reward alone or air alone. Next, we asked whether sleep deprivation affects memory consolidation. While sleep deprivation had no effect on retention scores after odor acquisition, retention for extinction learning was significantly reduced, indicating that consolidation of extinction memory but not acquisition memory was affected by sleep deprivation.",
+   "year": 2009,
+   "authors": [
+    "Syed Abid Hussaini",
+    "Lisa Bogusch",
+    "Tim Landgraf",
+    "Randolf Menzel"
+   ],
+   "url": "https://doi.org/10.1101/lm.1578409",
+   "source": "OpenAlex",
+   "citations": 82,
+   "venue": "Learning & Memory",
+   "preprint": false
+  },
+  {
+   "id": "P3",
+   "title": "Sleep Deprivation, Memory Consolidation, and Cognitive Function: A Neuroscience Analysis",
+   "abstract": "Although the negative effects of sleep deprivation on learning, memory and executive function are well-known, an increasing number of studies have put forward that these impairments are mainly due to a disturbance in sleep-dependent memory consolidation rather than fatigue alone. This paper investigates the connection between sleep and memory and cognition, examines how the brain processes information during sleep to promote learning, and enhances high-order thinking skills. Currently, it has been shown that memories formed in a waking state are organised during sleep through cooperation among the hippocampus, neocortex and prefrontal cortex. Meanwhile, there is temporal coupling between the cortical slow oscillations, thalamocortical sleep spindles and hippocampal sharp-wave ripples which collectively promote hippocampal replay and cortical plasticity and drive a redistribution of newly acquired information through long-term cortical networks. Synaptic homeostasis which keeps the brain efficient and prevents the loss of learning capability also mentioned in this review. All the above mechanisms are disrupted when sleep is lost, there is an impact on the communication between the hippocampus and cortex and memory and executive function are reduced. Finally, behaviour and neuroscience-based interventions to enhance sleep-dependent memory consolidation and thus improve cognitive functioning are discussed. Overall, the available evidence suggests that sleep primarily affects cognition via modulation of memory processes, and better understanding of the physiology of sleep can help improve cognitive function and contribute to new therapeutic approaches.",
+   "year": 2026,
+   "authors": [
+    "蔡安庭"
+   ],
+   "url": "https://doi.org/10.54254/2753-8818/2026.hz37188",
+   "source": "OpenAlex",
+   "citations": 0,
+   "venue": "Theoretical and Natural Science",
+   "preprint": false
+  },
+  {
+   "id": "P4",
+   "title": "Effects of Daytime Food Intake on Memory Consolidation during Sleep or Sleep Deprivation",
+   "abstract": "Sleep enhances memory consolidation. Bearing in mind that food intake produces many metabolic signals that can influence memory processing in humans (e.g., insulin), the present study addressed the question as to whether the enhancing effect of sleep on memory consolidation is affected by the amount of energy consumed during the preceding daytime. Compared to sleep, nocturnal wakefulness has been shown to impair memory consolidation in humans. Thus, a second question was to examine whether the impaired memory consolidation associated with sleep deprivation (SD) could be compensated by increased daytime energy consumption. To these aims, 14 healthy normal-weight men learned a finger tapping sequence (procedural memory) and a list of semantically associated word pairs (declarative memory). After the learning period, standardized meals were administered, equaling either ∼50% or ∼150% of the estimated daily energy expenditure. In the morning, after sleep or wakefulness, memory consolidation was tested. Plasma glucose was measured both before learning and retrieval. Polysomnographic sleep recordings were performed by electroencephalography (EEG). Independent of energy intake, subjects recalled significantly more word pairs after sleep than they did after SD. When subjects stayed awake and received an energy oversupply, the number of correctly recalled finger sequences was equal to those seen after sleep. Plasma glucose did not differ among conditions, and sleep time in the sleep conditions was not influenced by the energy intake interventions. These data indicate that the daytime energy intake level affects neither sleep's capacity to boost the consolidation of declarative and procedural memories, nor sleep's quality. However, high energy intake was followed by an improved procedural but not declarative memory consolidation under conditions of SD. This suggests that the formation of procedural memory is not only triggered by sleep but is also sensitive to the fluctuations in the energy state of the body.",
+   "year": 2012,
+   "authors": [
+    "Nina Herzog",
+    "Alexia Friedrich",
+    "Naoko Fujita",
+    "Steffen Gais",
+    "Kamila Jauch‐Chara",
+    "Kerstin M. Oltmanns",
+    "Christian Benedict"
+   ],
+   "url": "https://doi.org/10.1371/journal.pone.0040298",
+   "source": "OpenAlex",
+   "citations": 21,
+   "venue": "PLoS ONE",
+   "preprint": false
+  },
+  {
+   "id": "P5",
+   "title": "Functional neuroimaging insights into how sleep and sleep deprivation affect memory and cognition",
+   "abstract": "PURPOSE OF REVIEW: The review summarizes current knowledge about what fMRI has revealed regarding the neurobehavioral correlates of sleep deprivation and sleep-dependent memory consolidation. RECENT FINDINGS: Functional imaging studies of sleep deprivation have characterized its effects on a number of cognitive domains, the best studied of these being working memory. There is a growing appreciation that it is important to consider interindividual differences in vulnerability to sleep deprivation, task and task difficulty when interpreting imaging results. Our understanding of the role of sleep and the dynamic evolution of offline memory consolidation has benefited greatly from human imaging studies. Both hippocampal-dependent and hippocampal-independent memory systems have been studied. SUMMARY: Functional imaging studies contrasting sleep-deprived and well-rested brains provide substantial evidence that sleep is highly important for optimal cognitive function and learning. The experimental paradigms developed to date merit evaluation in clinical settings to determine the impact of sleep disruption in sleep disorders.",
+   "year": 2008,
+   "authors": [
+    "Michael W.L. Chee",
+    "Lisa Y.M. Chuah"
+   ],
+   "url": "https://doi.org/10.1097/wco.0b013e3283052cf7",
+   "source": "OpenAlex",
+   "citations": 298,
+   "venue": "Current Opinion in Neurology",
+   "preprint": false
+  },
+  {
+   "id": "P6",
+   "title": "The role of 5-HT2A receptors in sleep architecture and memory consolidation in the animal model",
+   "abstract": "This thesis is concerned with the serotonin system and its influence on sleep and memory consolidation. Psilocybin, a neuroplastic serotonergic psychedelic, has recently been investigated mainly for its therapeutic potential. Sleep changes associated with administration of the nonselective serotonin receptor agonist psilocybin and the selective 5-HT2A receptor antagonist MDL100907, or their combination, were monitored using a biotelemetry device 24 hours after their administration in two groups, with and without sleep deprivation. We further investigated how sleep manipulation and occupancy of these receptors affects sleep parameters and whether deprivation or modulation of the receptors affects memory consolidation in behavioral tasks of object place recognition and Morris water maze. Administration of psilocybin and MDL100907 did not alter NREM sleep but did affect wakefulness, REM phase duration, and onset latency of this phase. Unfortunately, behavioral tasks showed no effect of substances or sleep deprivation on memory consolidation. Keywords: memory, sleep, consolidation, 5-HT receptors, psychedelics",
+   "year": 2026,
+   "authors": [
+    "Kristýna Aleksić"
+   ],
+   "url": "https://doi.org/10.1016/j.nsa.2025.106729",
+   "source": "OpenAlex",
+   "citations": 0,
+   "venue": "Neuroscience Applied",
+   "preprint": false
+  },
+  {
+   "id": "P7",
+   "title": "Sleep Deprivation Impairs Consolidation of Cued Fear Memory in Rats",
+   "abstract": "Post-learning sleep facilitates negative memory consolidation and also helps preserve it over several years. It is believed, therefore, that sleep deprivation may help prevent consolidation of fearful memory. Its effect, however, on consolidation of negative/frightening memories is not known. Cued fear-conditioning (CuFC) is a widely used model to understand the neural basis of negative memory associated with anxiety disorders. In this study, we first determined the suitable circadian timing for consolidation of CuFC memory and changes in sleep architecture after CuFC. Thereafter, we studied the effect of sleep deprivation on CuFC memory consolidation. Three sets of experiments were performed in male Wistar rat (n=51). In experiment-I, animals were conditioned to cued-fear by presenting ten tone-shock paired stimuli during lights-on (7 AM) (n=9) and lights-off (7 PM) (n=9) periods. In experiment-II, animals were prepared for polysomnographic recording (n=8) and changes in sleep architecture after CuFC was determined. Further in experiment-III, animals were cued fear-conditioned during the lights-off period and were randomly divided into four groups: Sleep-Deprived (SD) (n=9), Non-Sleep Deprived (NSD) (n=9), Stress Control (SC) (n=9) and Tone Control (n=7). Percent freezing amount, a hallmark of fear, was compared statistically in these groups. Rats trained during the lights-off period exhibited significantly more freezing compared to lights-on period. In CuFC trained animals, total sleep amount did not change, however, REM sleep decreased significantly. Further, out of total sleep time, animals spent proportionately more time in NREM sleep. Nevertheless, SD animals exhibited significantly less freezing compared to NSD and SC groups. These data suggest that sleep plays an important role in the consolidation of cued fear-conditioned memory.",
+   "year": 2012,
+   "authors": [
+    "Tankesh Kumar",
+    "Sushil K. Jha"
+   ],
+   "url": "https://doi.org/10.1371/journal.pone.0047042",
+   "source": "OpenAlex",
+   "citations": 87,
+   "venue": "PLoS ONE",
+   "preprint": false
+  },
+  {
+   "id": "P8",
+   "title": "Slow Wave Sleep and REM Sleep Awakenings Do Not Affect Sleep Dependent Memory Consolidation",
+   "abstract": "STUDY OBJECTIVES: The effects of REM sleep and slow wave sleep (SWS) deprivation on sleep-dependent motor and declarative memory consolidation. DESIGN: Randomized, within-subject, cross-over study. SETTING: Weekly (women: monthly) sleep laboratory visits, with retest 60 hours later. PARTICIPANTS: Twelve healthy subjects (6 men) aged between 20 and 30 years. INTERVENTIONS: REM sleep deprivation, SWS deprivation, or undisturbed sleep. MEASUREMENTS AND RESULTS: We deprived subjects once each of REM sleep and SWS, and once let them sleep undisturbed through the night. After each night, we tested declarative and procedural memory consolidation. We tested memory performance by a verbal paired associate task and a sequential finger-tapping task at 21:00 on the study night and again 60 hours later. Although REM sleep and SWS awakenings led to a significant reduction of the respective sleep stages, memory consolidation remained unaffected. We also found a significant correlation between the declarative task and sleep spindles in the undisturbed condition, especially the sleep spindles in the first third of the night. CONCLUSION: We suggest that word-pair learning relies on stage 2 sleep spindles and requires little SWS. Their sleep dependent consolidation is not affected by SWS deprivation. Simple motor tasks may either be consolidated in stage 2 sleep or depend on only small amounts of REM sleep. Their sleep dependent consolidation is not influenced by REM sleep deprivation.",
+   "year": 2009,
+   "authors": [
+    "Lisa Genzel",
+    "Martin Dresler",
+    "Renate Wehrle",
+    "Michael Grözinger",
+    "Axel Steiger"
+   ],
+   "url": "https://doi.org/10.5665/sleep/32.3.302",
+   "source": "OpenAlex",
+   "citations": 151,
+   "venue": "SLEEP",
+   "preprint": false
+  },
+  {
+   "id": "P9",
+   "title": "Sleep and Memory Dynamics: A Literature Review of Sleep-Dependent Memory Consolidation and Sleep Deprivation",
+   "abstract": "Sleep is an essential biological process involved in cognitive functioning, memory consolidation and emotional regulation. During adolescence and young adulthood, adequate sleep is particularly important because of ongoing neurological development and increasing academic and social demands. This literature review examines the relationship between sleep and memory, focusing on the neurocognitive mechanisms underlying memory formation, the roles of rapid eye movement (REM) and non-REM (NREM) sleep, the effects of acute and chronic sleep deprivation, differences in memory-system vulnerability, and the potential reversibility of sleep-related cognitive impairments. Evidence from human experiments, animal studies and computational models suggests that sleep supports memory processing through interactions between hippocampal activity, cortical networks and synaptic plasticity. Research also indicates that sleep restriction can impair memory encoding and consolidation, although the magnitude and nature of these effects vary across studies and memory tasks. Recent experimental research involving young adolescents has also found that repeated sleep restriction can selectively affect the ability to distinguish similar items in memory tasks [11]. Evidence concerning sleep recovery suggests that some sleep-related impairments may be reversible, although complete recovery cannot be assumed. Important limitations in the literature include reliance on animal models, differences in experimental sleep-restriction protocols and a relatively limited number of studies examining multiple memory systems in adolescents. Further longitudinal and experimental research is needed to clarify the long-term cognitive consequences of insufficient sleep during development. Keywords: Sleep deprivation, memory consolidation, neuroplasticity, REM sleep, NREM sleep, adolescence. Preprint Notice: This manuscript is an open-access scientific preprint published in the Global Youth Science Journal (GYSJ) Preprints repository. It has not undergone formal journal peer review. Permanent Repository URL: https://globalyouthsciencejournal.app/preprint/202612.0034",
+   "year": 2026,
+   "authors": [
+    "Mohamed H. Rubaie"
+   ],
+   "url": "https://doi.org/10.5281/zenodo.24869414",
+   "source": "OpenAlex",
+   "citations": 0,
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "preprint": true
+  },
+  {
+   "id": "P10",
+   "title": "How Aging Affects Sleep-Dependent Memory Consolidation?",
+   "abstract": "Sleep plays multiple functions among which energy conservation or recuperative processes. Besides, growing evidence indicate that sleep plays also a major role in memory consolidation, a process by which recently acquired and labile memory traces are progressively strengthened into more permanent and/or enhanced forms. Indeed, memories are not stored as they were initially encoded but rather undergo a gradual reorganization process, which is favoured by the neurochemical environment and the electrophysiological activity observed during sleep. Two putative, probably not exclusive, models (“hippocampo-neocortical dialogue” and “synaptic homeostasis hypothesis”) have been proposed to explain the beneficial effect of sleep on memory processes. It is worth noting that all data gathered until now emerged from studies conducted in young subjects. The investigation of the relationships between sleep and memory in older adults has sparked off little interest until recently. Though, aging is characterized by memory impairment, changes in sleep architecture, as well as brain and neurochemical alterations. All these elements suggest that sleep-dependent memory consolidation may be impaired or occurs differently in older adults. Here, we give an overview of the mechanisms governing sleep-dependent memory consolidation, and the crucial points of this complex process that may dysfunction and result in impaired memory consolidation in aging.",
+   "year": 2012,
+   "authors": [
+    "Caroline Harand",
+    "Françoise Bertran",
+    "Franck Doidy",
+    "Fabian Guenolé",
+    "Béatrice Desgranges",
+    "Francis Eustache",
+    "Géraldine Rauchs"
+   ],
+   "url": "https://doi.org/10.3389/fneur.2012.00008",
+   "source": "OpenAlex",
+   "citations": 97,
+   "venue": "Frontiers in Neurology",
+   "preprint": false
+  },
+  {
+   "id": "P11",
+   "title": "Neurobiological Consequences of Sleep Deprivation",
+   "abstract": "Although the physiological function of sleep is not completely understood, it is well documented that it contributes significantly to the process of learning and memory. Ample evidence suggests that adequate sleep is essential for fostering connections among neuronal networks for memory consolidation in the hippocampus. Sleep deprivation studies are extremely valuable in understanding why we sleep and what are the consequences of sleep loss. Experimental sleep deprivation in animals allows us to gain insight into the mechanism of sleep at levels not possible to study in human subjects. Many useful approaches have been utilized to evaluate the effect of sleep loss on cognitive function, each with relative advantages and disadvantages. In this review we discuss sleep and the detrimental effects of sleep deprivation mostly in experimental animals. The negative effects of sleep deprivation on various aspects of brain function including learning and memory, synaptic plasticity and the state of cognition-related signaling molecules are discussed.",
+   "year": 2013,
+   "authors": [
+    "Karim A. Alkadhi",
+    "Munder A. Zagaar",
+    "Ibrahim Abdulrahman Alhaider",
+    "Samina Salim",
+    "Abdulaziz Mohamed Aleisa"
+   ],
+   "url": "https://doi.org/10.2174/1570159x11311030001",
+   "source": "OpenAlex",
+   "citations": 149,
+   "venue": "Current Neuropharmacology",
+   "preprint": false
+  },
+  {
+   "id": "P12",
+   "title": "Sleep-dependency of episodic-like memory consolidation in rats",
+   "abstract": "Episodic memory refers to the recollection of a representation that binds together into a unique past experience \"what\" happened, \"where\" and \"when\". Sleep has been identified as a state that optimizes the consolidation of newly acquired memory. To determine if sleep is important for the consolidation of episodic-like memory, we tested rats on an episodic-like memory task requiring the binding of an object memory into a spatio-temporal context, as well as retention of its individual components, using separate tests of novel-object recognition (\"what\"), object-place recognition (\"where\") and temporal memory (\"when\"), respectively. The 80-min retention interval between encoding of the task and retrieval testing covered either a period of regular morning sleep or sleep deprivation or a period of evening wakefulness. Sleep during the retention interval, compared with the other two retention conditions, significantly enhanced retrieval in the episodic-like memory task as well as in the object-place recognition and temporal memory tasks. In fact, when the rats stayed awake during the retention interval, there was no significant memory left at retrieval testing for the learnt object place and temporal memory. Sleep did not benefit novel-object recognition memory which unlike the other components of episodic-like memory is considered not to critically rely on the hippocampus. In an additional delayed sleep condition, episodic-like memory in rats which had stayed awake during the first 80-min interval after encoding, was not recovered when they were allowed to sleep during a subsequent 80-min interval. Our results suggest that sleep specifically supports the aspects in episodic memory most closely linked to hippocampal function, i.e., the binding of an event into spatio-temporal context as well as the spatio-temporal context itself. Sleep is particularly effective when it occurs shortly after encoding.",
+   "year": 2012,
+   "authors": [
+    "Marion Inostroza",
+    "Sonja Binder",
+    "Jan Born"
+   ],
+   "url": "https://doi.org/10.1016/j.bbr.2012.09.011",
+   "source": "OpenAlex",
+   "citations": 113,
+   "venue": "Behavioural Brain Research",
+   "preprint": false
+  },
+  {
+   "id": "P13",
+   "title": "A brief period of sleep deprivation negatively impacts the acquisition, consolidation, and retrieval of object-location memories",
+   "abstract": "Memory is a cognitive concept and refers to the storage of information over a longer time period. It exists of a series of complementary processes; acquisition, consolidation, and retrieval. Each of these processes has its own partly unique neurobiological signature. Sleep deprivation is known to impair hippocampus-dependent long-term memories. Many studies have used extended periods of wakefulness, affecting all three memory processes, thereby making it unable to determine how each of the processes is affected by sleep loss, separately. Others have extensively examined the effects on memory consolidation, showing the detrimental effect of sleep deprivation during the consolidation process on memory formation. Few studies have investigated how memory acquisition and its retrieval are affected by sleep loss. In the present study, we therefore assessed in mice how sleep deprivation negatively impacts memory acquisition, consolidation, and retrieval, in the Object Location Memory task. Mice were sleep deprived for six hours at the beginning of the light phase using the gentle handling method, 1) directly preceding the learning trial (acquisition), 2) immediately after the learning trial (consolidation), or 3) directly preceding the test trial (retrieval). Memory was assessed at either a 24-h or 1-h interval. Using this approach, we show for the first time that six hours of sleep deprivation attenuates the acquisition, consolidation, and retrieval of object-location memories in mice.",
+   "year": 2020,
+   "authors": [
+    "Pim R.A. Heckman",
+    "Femke Roig Kuhn",
+    "Peter Meerlo",
+    "Robbert Havekes"
+   ],
+   "url": "https://doi.org/10.1016/j.nlm.2020.107326",
+   "source": "OpenAlex",
+   "citations": 43,
+   "venue": "Neurobiology of Learning and Memory",
+   "preprint": false
+  },
+  {
+   "id": "P14",
+   "title": "Sleep Deprivation and the Epigenome",
+   "abstract": "Sleep deprivation disrupts the lives of millions of people every day and has a profound impact on the molecular biology of the brain. These effects begin as changes within a neuron, at the DNA and RNA level, and result in alterations in neuronal plasticity and dysregulation of many cognitive functions including learning and memory. The epigenome plays a critical role in regulating gene expression in the context of memory storage. In this review article, we begin by describing the effects of epigenetic alterations on the regulation of gene expression, focusing on the most common epigenetic mechanisms: (i) DNA methylation; (ii) histone modifications; and (iii) non-coding RNAs. We then discuss evidence suggesting that sleep loss impacts the epigenome and that these epigenetic alterations might mediate the changes in cognition seen following disruption of sleep. The link between sleep and the epigenome is only beginning to be elucidated, but clear evidence exists that epigenetic alterations occur following sleep deprivation. In the future, these changes to the epigenome could be utilized as biomarkers of sleep loss or as therapeutic targets for sleep-related disorders.",
+   "year": 2018,
+   "authors": [
+    "Marie E. Gaine",
+    "Snehajyoti Chatterjee",
+    "Ted G. Abel"
+   ],
+   "url": "https://doi.org/10.3389/fncir.2018.00014",
+   "source": "OpenAlex",
+   "citations": 171,
+   "venue": "Frontiers in Neural Circuits",
+   "preprint": false
+  },
+  {
+   "id": "P15",
+   "title": "Sleep deprivation and memory: Meta-analytic reviews of studies on sleep deprivation before and after learning.",
+   "abstract": "Research suggests that sleep deprivation both before and after encoding has a detrimental effect on memory for newly learned material. However, there is as yet no quantitative analyses of the size of these effects. We conducted two meta-analyses of studies published between 1970 and 2020 that investigated effects of total, acute sleep deprivation on memory (i.e., at least one full night of sleep deprivation): one for deprivation occurring before learning and one for deprivation occurring after learning. The impact of sleep deprivation after learning on memory was associated with Hedges' g = 0.277, 95% CI [0.177, 0.377]. Whether testing took place immediately after deprivation or after recovery sleep moderated the effect, with significantly larger effects observed in immediate tests. Procedural memory tasks also showed significantly larger effects than declarative memory tasks. The impact of sleep deprivation before learning was associated with Hedges' g = 0.621, 95% CI [0.473, 0.769]. Egger's tests for funnel plot asymmetry suggested significant publication bias in both meta-analyses. Statistical power was very low in most of the analyzed studies. Highly powered, preregistered replications are needed to estimate the underlying effect sizes more precisely. (PsycInfo Database Record (c) 2022 APA, all rights reserved).",
+   "year": 2021,
+   "authors": [
+    "Chloe Rhianne Newbury",
+    "Rebecca Crowley",
+    "Kathleen Rastle",
+    "Jakke Tamminen"
+   ],
+   "url": "https://doi.org/10.1037/bul0000348",
+   "source": "OpenAlex",
+   "citations": 151,
+   "venue": "Psychological Bulletin",
+   "preprint": false
+  },
+  {
+   "id": "P16",
+   "title": "Sleep Deprivation and False Memories",
+   "abstract": "Many studies have investigated factors that affect susceptibility to false memories. However, few have investigated the role of sleep deprivation in the formation of false memories, despite overwhelming evidence that sleep deprivation impairs cognitive function. We examined the relationship between self-reported sleep duration and false memories and the effect of 24 hr of total sleep deprivation on susceptibility to false memories. We found that under certain conditions, sleep deprivation can increase the risk of developing false memories. Specifically, sleep deprivation increased false memories in a misinformation task when participants were sleep deprived during event encoding, but did not have a significant effect when the deprivation occurred after event encoding. These experiments are the first to investigate the effect of sleep deprivation on susceptibility to false memories, which can have dire consequences.",
+   "year": 2014,
+   "authors": [
+    "Steven J. Frenda",
+    "Lawrence Patihis",
+    "Elizabeth F. Loftus",
+    "Holly C. Lewis",
+    "Kimberly M. Fenn"
+   ],
+   "url": "https://doi.org/10.1177/0956797614534694",
+   "source": "OpenAlex",
+   "citations": 102,
+   "venue": "Psychological Science",
+   "preprint": false
+  }
+ ],
+ "sources": {
+  "OpenAlex": "16 found",
+  "arXiv": "0 found",
+  "Semantic Scholar": "rate limited"
+ },
+ "claims": [
+  {
+   "paper": "P1",
+   "claim": "Sleep deprivation impairs memory accuracy, cognitive flexibility, and attention by disrupting synaptic plasticity, neurogenesis, oxidative stress, and neuroinflammation.",
+   "type": "finding",
+   "quote": "Lack of sleep affects synaptic plasticity and neurogenesis, as well as oxidative stress and neuroinflammation, all of which impair memory accuracy, cognitive flexibility, and attention.",
+   "id": "C1"
+  },
+  {
+   "paper": "P1",
+   "claim": "Recovery sleep and naps can mitigate the negative effects of sleep loss on cognition.",
+   "type": "method",
+   "quote": "",
+   "id": "C2"
+  },
+  {
+   "paper": "P2",
+   "claim": "Sleep deprivation reduces retention of extinction memory but does not affect acquisition memory in honeybees.",
+   "type": "finding",
+   "quote": "sleep deprivation had no effect on retention scores after odor acquisition, retention for extinction learning was significantly reduced.",
+   "id": "C3"
+  },
+  {
+   "paper": "P2",
+   "claim": "Bees exhibit more sleep during the dark phase, characterized by symmetrical antennal activity.",
+   "type": "finding",
+   "quote": "",
+   "id": "C4"
+  },
+  {
+   "paper": "P3",
+   "claim": "Sleep loss disrupts the coupling of cortical slow oscillations, sleep spindles, and hippocampal ripples, impairing memory consolidation and executive function.",
+   "type": "finding",
+   "quote": "",
+   "id": "C5"
+  },
+  {
+   "paper": "P3",
+   "claim": "Memory impairments from sleep deprivation are attributed more to disrupted sleep‑dependent consolidation than to fatigue alone.",
+   "type": "hypothesis",
+   "quote": "these impairments are mainly due to a disturbance in sleep-dependent memory consolidation rather than fatigue alone.",
+   "id": "C6"
+  },
+  {
+   "paper": "P4",
+   "claim": "Sleep, regardless of daytime energy intake, leads to better declarative memory recall than sleep deprivation.",
+   "type": "finding",
+   "quote": "Independent of energy intake, subjects recalled significantly more word pairs after sleep than they did after SD.",
+   "id": "C7"
+  },
+  {
+   "paper": "P4",
+   "claim": "Increased daytime caloric intake does not compensate for the memory consolidation deficits caused by sleep deprivation.",
+   "type": "limitation",
+   "quote": "",
+   "id": "C8"
+  },
+  {
+   "paper": "P5",
+   "claim": "Functional MRI studies show that sleep deprivation markedly impairs working memory performance.",
+   "type": "finding",
+   "quote": "Functional imaging studies of sleep deprivation have characterized its effects on a number of cognitive domains, the best studied of these being working memory.",
+   "id": "C9"
+  },
+  {
+   "paper": "P5",
+   "claim": "Interindividual differences and task difficulty modulate the neurobehavioral impact of sleep deprivation observed in imaging studies.",
+   "type": "limitation",
+   "quote": "It is important to consider interindividual differences in vulnerability to sleep deprivation, task and task difficulty when interpreting imaging results.",
+   "id": "C10"
+  },
+  {
+   "paper": "P6",
+   "claim": "Psilocybin and the 5‑HT2A antagonist MDL100907 alter wakefulness, REM duration, and REM onset latency without affecting NREM sleep.",
+   "type": "finding",
+   "quote": "Administration of psilocybin and MDL100907 did not alter NREM sleep but did affect wakefulness, REM phase duration, and onset latency of this phase.",
+   "id": "C11"
+  },
+  {
+   "paper": "P6",
+   "claim": "Neither psilocybin nor MDL100907, nor sleep deprivation, impacted memory consolidation in object place recognition or Morris water maze tasks.",
+   "type": "finding",
+   "quote": "behavioral tasks showed no effect of substances or sleep deprivation on memory consolidation.",
+   "id": "C12"
+  },
+  {
+   "paper": "P7",
+   "claim": "Sleep deprivation after cued fear conditioning reduces the consolidation of fear memory in rats.",
+   "type": "finding",
+   "quote": "",
+   "id": "C13"
+  },
+  {
+   "paper": "P7",
+   "claim": "Cued fear memory consolidates better when conditioning occurs during the lights‑off (active) period.",
+   "type": "finding",
+   "quote": "",
+   "id": "C14"
+  },
+  {
+   "paper": "P8",
+   "claim": "Depriving REM sleep or slow‑wave sleep does not impair declarative or procedural memory consolidation.",
+   "type": "finding",
+   "quote": "Although REM sleep and SWS awakenings led to a significant reduction of the respective sleep stages, memory consolidation remained unaffected.",
+   "id": "C15"
+  },
+  {
+   "paper": "P8",
+   "claim": "Word‑pair learning performance correlates with stage‑2 sleep spindles, especially in the first third of the night.",
+   "type": "finding",
+   "quote": "We also found a significant correlation between the declarative task and sleep spindles in the undisturbed condition, especially the sleep spindles in the first third of the night.",
+   "id": "C16"
+  },
+  {
+   "paper": "P9",
+   "claim": "Repeated sleep restriction in adolescents selectively impairs the ability to discriminate similar items in memory tasks.",
+   "type": "finding",
+   "quote": "Recent experimental research involving young adolescents has also found that repeated sleep restriction can selectively affect the ability to distinguish similar items in memory tasks.",
+   "id": "C17"
+  },
+  {
+   "paper": "P9",
+   "claim": "The magnitude of sleep‑restriction effects on memory encoding and consolidation varies across studies and task types.",
+   "type": "limitation",
+   "quote": "Research also indicates that sleep restriction can impair memory encoding and consolidation, although the magnitude and nature of these effects vary across studies and memory tasks.",
+   "id": "C18"
+  },
+  {
+   "paper": "P10",
+   "claim": "Aging may alter or impair sleep‑dependent memory consolidation due to changes in sleep architecture and neurochemistry.",
+   "type": "hypothesis",
+   "quote": "All these elements suggest that sleep‑dependent memory consolidation may be impaired or occurs differently in older adults.",
+   "id": "C19"
+  },
+  {
+   "paper": "P10",
+   "claim": "Existing data on sleep‑dependent memory consolidation are derived almost exclusively from young subjects.",
+   "type": "limitation",
+   "quote": "It is worth noting that all data gathered until now emerged from studies conducted in young subjects.",
+   "id": "C20"
+  },
+  {
+   "paper": "P11",
+   "claim": "Sleep deprivation disrupts hippocampal synaptic plasticity and memory‑related signaling molecules in animal models.",
+   "type": "finding",
+   "quote": "The negative effects of sleep deprivation on various aspects of brain function including learning and memory, synaptic plasticity and the state of cognition‑related signaling molecules are discussed.",
+   "id": "C21"
+  },
+  {
+   "paper": "P12",
+   "claim": "Post‑encoding sleep enhances retrieval of episodic‑like memory, object‑place, and temporal components in rats.",
+   "type": "finding",
+   "quote": "Sleep during the retention interval, compared with the other two retention conditions, significantly enhanced retrieval in the episodic‑like memory task as well as in the object‑place recognition and temporal memory tasks.",
+   "id": "C22"
+  },
+  {
+   "paper": "P12",
+   "claim": "Sleep deprivation eliminates retention of object‑place and temporal memory, leaving no significant memory at test.",
+   "type": "finding",
+   "quote": "When the rats stayed awake during the retention interval, there was no significant memory left at retrieval testing for the learnt object place and temporal memory.",
+   "id": "C23"
+  },
+  {
+   "paper": "P12",
+   "claim": "Sleep does not improve novel‑object recognition memory in the same task paradigm.",
+   "type": "finding",
+   "quote": "Sleep did not benefit novel‑object recognition memory which unlike the other…",
+   "id": "C24"
+  },
+  {
+   "paper": "P13",
+   "claim": "Six hours of sleep deprivation before learning impairs acquisition of object-location memory in mice.",
+   "type": "finding",
+   "quote": "",
+   "id": "C25"
+  },
+  {
+   "paper": "P13",
+   "claim": "Sleep deprivation after learning reduces consolidation of object-location memory in mice.",
+   "type": "finding",
+   "quote": "immediately after the learning trial (consolidation)",
+   "id": "C26"
+  },
+  {
+   "paper": "P13",
+   "claim": "Sleep deprivation before testing impairs retrieval of object-location memory in mice.",
+   "type": "finding",
+   "quote": "directly preceding the test trial (retrieval)",
+   "id": "C27"
+  },
+  {
+   "paper": "P14",
+   "claim": "Sleep deprivation leads to measurable epigenetic alterations such as DNA methylation, histone modifications, and non‑coding RNA changes.",
+   "type": "finding",
+   "quote": "clear evidence exists that epigenetic alterations occur following sleep deprivation",
+   "id": "C28"
+  },
+  {
+   "paper": "P14",
+   "claim": "Epigenetic changes induced by sleep loss may serve as biomarkers or therapeutic targets for sleep‑related disorders.",
+   "type": "hypothesis",
+   "quote": "these changes to the epigenome could be utilized as biomarkers of sleep loss or as therapeutic targets",
+   "id": "C29"
+  },
+  {
+   "paper": "P15",
+   "claim": "Acute total sleep deprivation before learning produces a medium‑sized negative effect on memory (Hedges' g = 0.621).",
+   "type": "finding",
+   "quote": "impact of sleep deprivation before learning was associated with Hedges' g = 0.621, 95% CI [0.473, 0.769]",
+   "id": "C30"
+  },
+  {
+   "paper": "P15",
+   "claim": "Sleep deprivation after learning has a smaller negative effect on memory (Hedges' g = 0.277), especially when testing occurs immediately.",
+   "type": "finding",
+   "quote": "",
+   "id": "C31"
+  },
+  {
+   "paper": "P15",
+   "claim": "Existing studies on sleep deprivation and memory suffer from low statistical power and publication bias.",
+   "type": "limitation",
+   "quote": "",
+   "id": "C32"
+  },
+  {
+   "paper": "P16",
+   "claim": "Total sleep deprivation during event encoding increases false memories in a misinformation task.",
+   "type": "finding",
+   "quote": "sleep deprivation increased false memories in a misinformation task when participants were sleep deprived during event encoding",
+   "id": "C33"
+  },
+  {
+   "paper": "P16",
+   "claim": "Sleep deprivation after event encoding does not significantly affect false‑memory formation.",
+   "type": "finding",
+   "quote": "did not have a significant effect when the deprivation occurred after event encoding",
+   "id": "C34"
+  },
+  {
+   "paper": "P16",
+   "claim": "The relationship between self‑reported sleep duration and false memories suggests that shorter sleep may raise false‑memory risk.",
+   "type": "hypothesis",
+   "quote": "examined the relationship between self‑reported sleep duration and false memories",
+   "id": "C35"
+  }
+ ],
+ "contradictions": [
+  {
+   "paper_a": "P4",
+   "a": "Sleep, regardless of daytime energy intake, leads to better declarative memory recall than sleep deprivation.",
+   "paper_b": "P8",
+   "b": "Depriving REM sleep or slow‑wave sleep does not impair declarative or procedural memory consolidation.",
+   "analysis": "Both address declarative memory after sleep loss, but P4 finds impairment while P8 finds no impairment, likely due to different sleep stages targeted.",
+   "severity": "contextual"
+  },
+  {
+   "paper_a": "P6",
+   "a": "Neither psilocybin nor MDL100907, nor sleep deprivation, impacted memory consolidation in object place recognition or Morris water maze tasks.",
+   "paper_b": "P12",
+   "b": "Sleep deprivation eliminates retention of object‑place and temporal memory, leaving no significant memory at test.",
+   "analysis": "Both examine object‑place memory after sleep deprivation; P6 reports no effect, P12 reports a complete loss, likely reflecting species or protocol differences.",
+   "severity": "contextual"
+  }
+ ],
+ "gaps": [
+  {
+   "title": "Effect of sleep deprivation on memory in older adults",
+   "description": "All studies on aging (P10) rely on young subjects; no data exist on older adults performing declarative or procedural tasks after sleep loss. This limits understanding of age‑specific vulnerability to sleep‑deprivation‑induced memory deficits.",
+   "type": "structural",
+   "why_it_matters": "Older adults are at higher risk for sleep disorders and memory decline, so targeted interventions require age‑specific evidence.",
+   "suggested_approach": "Recruit a cohort of adults aged 60–75, randomly assign them to 24‑hour total sleep deprivation or normal sleep, and assess recall of word pairs and procedural learning before and after sleep manipulation.",
+   "evidence": [
+    "P10"
+   ],
+   "confidence": "medium",
+   "query": "older adults sleep deprivation declarative memory study",
+   "status": "partial",
+   "status_reason": "Effects of sleep deprivation on working memory in younger and older adults (2018) partially addresses older adults but focuses on working memory components rather than declarative or procedural tasks.",
+   "closest": [
+    {
+     "title": "Sleep deprivation and memory: Meta-analytic reviews of studies on sleep deprivation before and after learning.",
+     "year": 2021,
+     "url": "https://doi.org/10.1037/bul0000348",
+     "citations": 151
+    },
+    {
+     "title": "Effects of sleep deprivation on component processes of working memory in younger and older adults",
+     "year": 2018,
+     "url": "https://doi.org/10.1093/sleep/zsx213",
+     "citations": 57
+    },
+    {
+     "title": "Acoustic Enhancement of Sleep Slow Oscillations and Concomitant Memory Improvement in Older Adults",
+     "year": 2017,
+     "url": "https://doi.org/10.3389/fnhum.2017.00109",
+     "citations": 317
+    }
+   ]
+  },
+  {
+   "title": "Interaction of caloric intake and sleep stage loss on memory consolidation",
+   "description": "P4 shows daytime calories do not compensate for sleep deprivation, while P8 shows selective stage‑specific sleep loss does not impair memory. No study has examined whether increased caloric intake can mitigate deficits when specific stages (e.g., REM or slow‑wave) are selectively deprived.",
+   "type": "intersection",
+   "why_it_matters": "Understanding metabolic compensation could inform dietary interventions for shift workers or patients with sleep stage deficits.",
+   "suggested_approach": "In a within‑subject design, deprive participants of REM sleep for one night, provide a high‑calorie meal the next day, and compare memory performance to a control night with normal sleep and standard calories.",
+   "evidence": [
+    "P4",
+    "P8"
+   ],
+   "confidence": "medium",
+   "query": "caloric intake REM sleep deprivation memory",
+   "status": "partial",
+   "status_reason": "Effects of Daytime Food Intake on Memory Consolidation during Sleep or Sleep Deprivation (2012) examines caloric intake and sleep deprivation but does not test stage‑specific sleep loss or caloric compensation for REM/slow‑wave deprivation.",
+   "closest": [
+    {
+     "title": "Effects of Daytime Food Intake on Memory Consolidation during Sleep or Sleep Deprivation",
+     "year": 2012,
+     "url": "https://doi.org/10.1371/journal.pone.0040298",
+     "citations": 21
+    },
+    {
+     "title": "Sleep deprivation and stress: a reciprocal relationship",
+     "year": 2020,
+     "url": "https://doi.org/10.1098/rsfs.2019.0092",
+     "citations": 370
+    },
+    {
+     "title": "Sleep Deprivation: Effects on Weight Loss and Weight Loss Maintenance",
+     "year": 2022,
+     "url": "https://doi.org/10.3390/nu14081549",
+     "citations": 152
+    }
+   ]
+  },
+  {
+   "title": "Species‑specific effects of psilocybin on sleep‑dependent memory consolidation",
+   "description": "P6 reports no memory effect of psilocybin or MDL100907 in mice, whereas P12 shows complete loss of object‑place memory after sleep deprivation in rats. The role of serotonergic modulation across species remains unexplored.",
+   "type": "contradictory",
+   "why_it_matters": "Serotonin agonists are being considered for cognitive enhancement; species differences could influence translational relevance.",
+   "suggested_approach": "Administer psilocybin to rats under the same sleep‑deprivation protocol used in P12 and assess object‑place memory, comparing results to the mouse data from P6.",
+   "evidence": [
+    "P6",
+    "P12"
+   ],
+   "confidence": "medium",
+   "query": "psilocybin sleep deprivation rat memory",
+   "status": "partial",
+   "status_reason": "Psilocybin elicits a conserved glucocorticoid‑responsive gene signature across five 5‑HT2A receptor‑rich brain regions in rat (2026) studies psilocybin effects in rats but does not assess sleep‑dependent memory consolidation or compare across species.",
+   "closest": [
+    {
+     "title": "The Effects of Daytime Psilocybin Administration on Sleep: Implications for Antidepressant Action",
+     "year": 2020,
+     "url": "https://doi.org/10.3389/fphar.2020.602590",
+     "citations": 44
+    },
+    {
+     "title": "Psilocybin elicits a conserved glucocorticoid-responsive gene signature across five 5-HT2A receptor-rich brain regions in rat",
+     "year": 2026,
+     "url": "https://doi.org/10.1017/neu.2026.10075",
+     "citations": 0
+    },
+    {
+     "title": "Mushrooms, Microdosing, and Mental Illness: The Effect of Psilocybin on Neurotransmitters, Neuroinflammation, and Neuroplasticity",
+     "year": 2025,
+     "url": "https://doi.org/10.2147/ndt.s500337",
+     "citations": 20
+    }
+   ]
+  },
+  {
+   "title": "Long‑term impact of adolescent sleep restriction on hippocampal plasticity",
+   "description": "P9 shows adolescent sleep restriction impairs discrimination of similar items, but no study has linked this behavioral deficit to long‑term changes in hippocampal synaptic plasticity or epigenetic markers in this age group.",
+   "type": "structural",
+   "why_it_matters": "Linking behavioral outcomes to underlying neurobiology is essential for developing targeted therapies for adolescents.",
+   "suggested_approach": "After repeated 4‑hour nightly sleep restriction in adolescent rats, perform electrophysiological recordings of hippocampal LTP and assay DNA methylation in the dentate gyrus, comparing to age‑matched controls.",
+   "evidence": [
+    "P9",
+    "P14"
+   ],
+   "confidence": "medium",
+   "query": "adolescent sleep restriction hippocampal plasticity epigenetics",
+   "status": "partial",
+   "status_reason": "An enriched environment improves maternal sleep deprivation‑induced cognitive deficits and synaptic plasticity via hippocampal histone acetylation (2023) investigates sleep deprivation effects on hippocampal plasticity but in maternal rodents, not adolescent sleep restriction.",
+   "closest": [
+    {
+     "title": "An enriched environment improves maternal sleep deprivation‐induced cognitive deficits and synaptic plasticity via hippocampal histone acetylation",
+     "year": 2023,
+     "url": "https://doi.org/10.1002/brb3.3018",
+     "citations": 23
+    },
+    {
+     "title": "Adolescent sleep and the foundations of prefrontal cortical development and dysfunction",
+     "year": 2022,
+     "url": "https://doi.org/10.1016/j.pneurobio.2022.102338",
+     "citations": 104
+    },
+    {
+     "title": "The Importance of Sleep in Overcoming Childhood Obesity and Reshaping Epigenetics",
+     "year": 2024,
+     "url": "https://doi.org/10.3390/biomedicines12061334",
+     "citations": 12
+    }
+   ]
+  }
+ ],
+ "topic": "how sleep deprivation affects memory consolidation"
+}

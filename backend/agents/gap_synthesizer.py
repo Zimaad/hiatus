@@ -1,65 +1,54 @@
-import json
+"""Proposes open questions, each tied to the papers that raise it."""
+from agents.analyst_agent import claims_block
 from state import ResearchState
-from utils.llm import get_llm
+from utils.llm import LLMError, ask_list
+from utils.text import clean, clip, normalise, scope_claims, valid_ids
 
-def gap_synthesizer(state: ResearchState) -> ResearchState:
-    print("[Gap Synthesizer] Identifying research gaps with deep synthesis...")
-    llm = get_llm(temperature=0.3)
+TYPES = {"structural", "contradictory", "intersection"}
+CONFIDENCE = {"high", "medium", "low"}
 
-    paper_titles = [p.get("title") for p in state["papers"]]
-    claims_summary = "\n".join([
-        f"- {c['paper_title']}: {[cl['claim'] for cl in c['claims']]}"
-        for c in state["claims"]
-    ])
-    contradictions_summary = "\n".join([
-        f"- {c['a']} vs {c['b']}: {c['analysis']}"
-        for c in state["contradictions"]
-    ]) if state.get("contradictions") else "None detected"
 
-    prompt = f"""You are a senior research strategist specializing in '{state['topic']}'. 
-Based on the research landscape below, identify 4-5 high-impact, specific research gaps.
+def gap_synthesizer(state: ResearchState) -> dict:
+    tensions = "\n".join(f"- {c['paper_a']} vs {c['paper_b']}: {c['analysis']}" for c in state.get("contradictions", [])) or "None found."
+    prompt = f"""You help a researcher decide what to study next about "{state['topic']}". From the claims below, propose 4 open questions this set of papers leaves unanswered.
 
-Topic: {state['topic']}
+Rules:
+- Every gap must follow from specific papers. List their ids in "evidence", at least two.
+- Be concrete: name the population, dataset, method or condition that is missing. "More research is needed" is not a gap.
+- "structural": something nobody in the set tested. "contradictory": papers disagree and nobody resolved it. "intersection": two lines of work that have not been combined.
+- "confidence" is how well these papers support that the gap is real. These are only abstracts, so use "high" rarely.
+- "query" is a 4 to 8 word literature search that would find the paper filling this gap, if it exists.
+- You have only seen these papers. Say what "these papers" do not cover. Never write "no study has" or "no data exist".
+- Write in plain, direct sentences.
 
-Research Context:
-Papers surveyed:
-{chr(10).join(f'- {t}' for t in paper_titles)}
+Return JSON: {{"gaps": [{{"title": "under 12 words", "description": "2 sentences on what is missing", "type": "structural", "why_it_matters": "1 sentence", "suggested_approach": "a first study someone could run, 1 or 2 sentences", "evidence": ["P1", "P4"], "confidence": "medium", "query": "..."}}]}}
 
-Core Claims:
-{claims_summary}
+Claims:
+{claims_block(state)}
 
-Detected Contradictions and Tensions:
-{contradictions_summary}
-
-Rules for Gap Identification:
-1. Structural Gap: A scenario where current architectures or methodologies logically stop working.
-2. Contradictory Gap: Where two established bodies of work suggest opposing outcomes, but no cross-experimental validation exists.
-3. Intersection Gap: A novel synthesis of two disconnected sub-fields found in the literature.
-
-Return ONLY a JSON array. Each gap should be extremely detailed.
-Format: [
-  {{
-    "title": "Short, catchy headline of the gap",
-    "description": "Very detailed 2-3 sentence technical description of the gap.",
-    "type": "structural|contradictory|intersection",
-    "why_it_matters": "The specific downstream scientific or technological impact of filling this gap.",
-    "suggested_approach": "A concrete technical path forward (mention specific methods or models).",
-    "confidence": "high|medium|low"
-  }}
-]"""
-
+Disagreements:
+{tensions}"""
     try:
-        response = llm.invoke(prompt)
-        raw = response.content.strip()
-        # Handle cases where LLM includes extra text
-        if "```json" in raw:
-            raw = raw.split("```json")[1].split("```")[0].strip()
-        elif "```" in raw:
-            raw = raw.split("```")[1].split("```")[0].strip()
-            
-        gaps = json.loads(raw)
-        print(f"[Gap Synthesizer] Produced {len(gaps)} high-detail gaps")
-        return {**state, "gaps": gaps}
-    except Exception as e:
-        print(f"[Gap Synthesizer] Failed: {e}")
-        return {**state, "gaps": [], "error": str(e)}
+        items = ask_list(prompt, "gaps", 0.3, 2400)
+    except LLMError as error:
+        return {"gaps": [], "error": str(error)}
+
+    known = {p["id"] for p in state["papers"]}
+    gaps, seen = [], set()
+    for item in items:
+        title, evidence = clean(item.get("title")), valid_ids(item.get("evidence"), known)
+        if not title or not evidence or normalise(title) in seen:
+            continue
+        seen.add(normalise(title))
+        kind, confidence = str(item.get("type", "")).lower(), str(item.get("confidence", "")).lower()
+        gaps.append({
+            "title": title, "description": scope_claims(clean(item.get("description"))),
+            "type": kind if kind in TYPES else "structural",
+            "why_it_matters": clean(item.get("why_it_matters")),
+            "suggested_approach": clean(item.get("suggested_approach")),
+            "evidence": evidence, "confidence": confidence if confidence in CONFIDENCE else "low",
+            "query": clip(item.get("query") or title, 120),
+        })
+    if not gaps:
+        return {"gaps": [], "error": "The papers found do not support any specific gap. Try a narrower topic."}
+    return {"gaps": gaps[:5]}
