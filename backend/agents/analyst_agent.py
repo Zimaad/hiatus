@@ -1,50 +1,45 @@
-import json
+"""Finds pairs of papers whose claims pull against each other."""
 from state import ResearchState
-from utils.llm import get_llm
+from utils.llm import LLMError, ask_list
+from utils.text import clean, valid_ids
 
-def analyst_agent(state: ResearchState) -> ResearchState:
-    print("[Analyst Agent] Detecting high-fidelity contradictions...")
-    llm = get_llm(temperature=0.2)
+SEVERITIES = {"direct", "partial", "contextual"}
 
-    claims_summary = "\n".join([
-        f"- [{c['year']}] {c['paper_title']}: {[cl['claim'] for cl in c['claims']]}"
-        for c in state["claims"]
-    ])
 
-    prompt = f"""You are a deep-learning research analyst. Analyze the following claims across various papers and identify significant contradictions, scientific disagreements, or empirical tensions.
+def claims_block(state: ResearchState) -> str:
+    years = {p["id"]: p["year"] for p in state["papers"]}
+    return "\n".join(f"[{c['paper']}, {years.get(c['paper'])}] ({c['type']}) {c['claim']}" for c in state["claims"])
 
-Consider:
-- Differing results on the same benchmark
-- Opposing theoretical claims
-- Divergent predictions for future scaling 
 
-Claims for Context:
-{claims_summary}
+def analyst_agent(state: ResearchState) -> dict:
+    prompt = f"""These claims come from different papers about "{state['topic']}". Find pairs of papers that disagree.
 
-Your task is to synthesize these into "Contradiction Pairs".
-Return ONLY a JSON array. 
-Format: [
-  {{
-    "a": "Detailed scientific claim from Paper X",
-    "b": "Opposing scientific claim from Paper Y",
-    "analysis": "Sophisticated technical analysis of why these two claims conflict (e.g., hidden variables, differing hyper-parameters, or fundamental theoretical divergence).",
-    "trend": "How this contradiction has evolved in the literature (if discernible).",
-    "severity": "critical|high|medium"
-  }}
-]"""
+Rules:
+- Each pair must cite two different papers from the list.
+- Both papers must make a claim about the same outcome. Two different outcomes are not a disagreement, even on the same topic.
+- "direct": same outcome, comparable subjects and setup, opposite result. "partial": they disagree only under some conditions. "contextual": a different species, dose, task or timing probably explains it. Most real cases are contextual.
+- Papers that merely study different things do not disagree. Return an empty list if nothing qualifies.
+- Write plainly. No jargon that is not in the claims.
 
+Return JSON with at most 4 items: {{"contradictions": [{{"paper_a": "P1", "a": "what paper A claims", "paper_b": "P2", "b": "what paper B claims", "analysis": "why they differ, in one or two sentences", "severity": "direct"}}]}}
+
+Claims:
+{claims_block(state)}"""
     try:
-        response = llm.invoke(prompt)
-        raw = response.content.strip()
-        # Handle cases where LLM includes extra text
-        if "```json" in raw:
-            raw = raw.split("```json")[1].split("```")[0].strip()
-        elif "```" in raw:
-            raw = raw.split("```")[1].split("```")[0].strip()
+        items = ask_list(prompt, "contradictions", 0.2, 1800)
+    except LLMError as error:
+        # Gaps can still be found without this step.
+        return {"contradictions": [], "warnings": [*state.get("warnings", []), f"Disagreements were skipped: {error}"]}
 
-        contradictions = json.loads(raw)
-        print(f"[Analyst Agent] Identified {len(contradictions)} high-detail tensions")
-        return {**state, "contradictions": contradictions}
-    except Exception as e:
-        print(f"[Analyst Agent] Failed: {e}")
-        return {**state, "contradictions": [], "error": str(e)}
+    known = {p["id"] for p in state["papers"]}
+    contradictions = []
+    for item in items:
+        a, b = valid_ids(item.get("paper_a"), known), valid_ids(item.get("paper_b"), known)
+        if not a or not b or a[0] == b[0] or not item.get("a") or not item.get("b"):
+            continue
+        severity = str(item.get("severity", "")).lower()
+        contradictions.append({
+            "paper_a": a[0], "a": clean(item["a"]), "paper_b": b[0], "b": clean(item["b"]),
+            "analysis": clean(item.get("analysis")), "severity": severity if severity in SEVERITIES else "contextual",
+        })
+    return {"contradictions": contradictions[:4]}

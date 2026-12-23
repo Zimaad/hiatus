@@ -1,71 +1,72 @@
-# 🌌 Hiatus: Neural Research Synthesis
+# Hiatus
 
-**Hiatus** is a high-fidelity research intelligence engine designed to identify structural gaps and latent contradictions within academic literature. By leveraging **LangGraph** for orchestrated multi-agent reasoning and **Groq (Llama 3.3)** for lightning-fast inference, it transforms thousands of papers into actionable research frontiers.
+Hiatus reads the abstracts on a research topic, compares what the papers claim, and proposes open questions. It then searches again for each question, to see whether someone has already answered it.
 
----
+Live site: https://hiatus-three.vercel.app
 
-## ✨ Features
+## How a scan works
 
-- **🔬 Analysis Lab**: Initiate deep semantic cross-analysis. Watch real-time as agents search, read, and synthesize research landscapes.
-- **📊 Intelligence Dashboard**: Track your research history and dynamic stats (Gaps Discovered, Papers Indexed).
-- **💬 AI Research Analyst**: Discuss findings with a persistent AI assistant that has full context of discovered gaps.
-- **🛡️ Multi-Key Rotation**: Built-in support for rotating Groq API keys to handle high-detail synthesis without rate limits.
-- **🔒 Secure Workspace**: Personal account management via Firebase Auth and Firestore persistence.
+| Stage | What happens | File |
+| --- | --- | --- |
+| Search | Queries OpenAlex, arXiv and Semantic Scholar at the same time and removes duplicates | `backend/agents/search_agent.py` |
+| Read | Pulls specific claims from each abstract. A quote is kept only if it appears in the abstract | `backend/agents/reader_agent.py` |
+| Compare | Finds papers that report different results for the same outcome | `backend/agents/analyst_agent.py` |
+| Propose | Writes open questions. Each must cite papers from the scan | `backend/agents/gap_synthesizer.py` |
+| Check | Searches for work that already answers each question, then labels it open, partly studied or studied | `backend/agents/checker_agent.py` |
 
----
+The server streams an event as each stage finishes, so the progress on screen is real. A scan takes about 15 to 35 seconds.
 
-## 🛠️ Technology Stack
+## Run it
 
-- **Frontend**: [Next.js 15+](https://nextjs.org/) (App Router, Turbopack), [Tailwind CSS](https://tailwindcss.com/)
-- **Backend**: [FastAPI](https://fastapi.tiangolo.com/), [LangGraph](https://www.langchain.com/langgraph), [LangChain](https://www.langchain.com/)
-- **Inference**: [Groq](https://groq.com/) (Llama 3.3 70B)
-- **Database/Auth**: [Firebase](https://firebase.google.com/) (Firestore, Auth)
+Backend, with Python 3.11 or later:
 
----
-
-## 🚀 Getting Started
-
-### 1. Backend Setup
 ```bash
 cd backend
 python -m venv venv
-source venv/bin/activate  # Windows: venv\Scripts\activate
+source venv/bin/activate   # Windows: venv\Scripts\activate
 pip install -r requirements.txt
-```
-Create a `.env` in `backend/`:
-```env
-GROQ_API_KEY=your_key_here
-GROQ_API_KEY_2=optional_second_key_for_rotation
-```
-Run the server:
-```bash
-uvicorn main:app --reload
+uvicorn main:app --reload --port 8000
 ```
 
-### 2. Frontend Setup
+Frontend, with Node 20 or later:
+
 ```bash
 cd frontend
 npm install
-```
-Create a `.env.local` in `frontend/`:
-```env
-NEXT_PUBLIC_FIREBASE_API_KEY=...
-NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=...
-...
-```
-Launch the app:
-```bash
 npm run dev
 ```
 
----
+### `backend/.env`
 
-## 🧠 Core Pipeline Architecture
+| Name | Needed | Purpose |
+| --- | --- | --- |
+| `GROQ_API_KEY` | Yes | Language model. `GROQ_API_KEY_2` and `GROQ_API_KEY_3` are used when the first is rate limited |
+| `GROQ_MODEL`, `GROQ_FALLBACK_MODEL` | No | Default to `openai/gpt-oss-120b` and `openai/gpt-oss-20b` |
+| `OPENALEX_API_KEY`, `SEMANTIC_SCHOLAR_API_KEY` | No | Higher search limits |
+| `FRONTEND_URL` | In production | Address of the site, if it is not the default. Other origins are refused |
 
-The **Obsidian Neural Core** follows a 4-stage pipeline:
-1. **Search Agent**: Scans Open Research APIs for relevant paper clusters.
-2. **Reader Agent**: Extracts granular technical claims and metrics.
-3. **Analyst Agent**: Detects high-fidelity contradictions and theoretical tensions.
-4. **Synthesizer Agent**: Formalizes structural gaps and suggests technical approaches.
+### `frontend/.env.local`
 
----
+| Name | Needed | Purpose |
+| --- | --- | --- |
+| `NEXT_PUBLIC_API_URL` | Yes | Address of the backend, such as `http://localhost:8000` |
+| `NEXT_PUBLIC_FIREBASE_*` | No | Accounts and synced libraries. Without them, scans are saved in the browser |
+
+## Deploy
+
+Deploy the backend first. The site needs its `/analyze/stream` route, which older versions do not have.
+
+Then publish `firestore.rules`, so people can read only their own scans:
+
+```bash
+firebase deploy --only firestore:rules
+```
+
+## Test
+
+```bash
+cd backend && pip install -r requirements-dev.txt && pytest tests
+cd frontend && npx tsc --noEmit && npm run lint && npm run build
+```
+
+The backend tests use fake papers and a fake model, so they need no keys.

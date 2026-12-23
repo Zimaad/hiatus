@@ -1,72 +1,46 @@
 "use client";
-
-import React, { createContext, useContext, useEffect, useState } from "react";
-import { 
-  onAuthStateChanged, 
-  User, 
-  signOut as firebaseSignOut,
-  GoogleAuthProvider,
-  signInWithPopup
-} from "firebase/auth";
+import { createContext, useContext, useEffect, useState } from "react";
+import { GoogleAuthProvider, onAuthStateChanged, signInWithPopup, signOut, type User } from "firebase/auth";
 import { auth } from "@/app/lib/firebase";
 
-interface AuthContextType {
+interface AuthValue {
   user: User | null;
   loading: boolean;
+  available: boolean;
   logout: () => Promise<void>;
   signInWithGoogle: () => Promise<void>;
 }
 
-const AuthContext = createContext<AuthContextType>({
-  user: null,
-  loading: true,
-  logout: async () => {},
-  signInWithGoogle: async () => {},
-});
+const AuthContext = createContext<AuthValue | null>(null);
 
-export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
+export function AuthProvider({ children }: { children: React.ReactNode }) {
   const [user, setUser] = useState<User | null>(null);
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(auth !== null);
 
   useEffect(() => {
-    const unsubscribe = onAuthStateChanged(auth, (user) => {
-      setUser(user);
+    if (!auth) return;
+    return onAuthStateChanged(auth, (next) => {
+      setUser(next);
       setLoading(false);
-      
-      // Handle cookie for middleware
-      if (user) {
-        document.cookie = `session=active; path=/; samesite=lax`;
-      } else {
-        document.cookie = `session=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT`;
-      }
     });
-
-    return () => unsubscribe();
   }, []);
 
-  const logout = async () => {
-    try {
-      await firebaseSignOut(auth);
-    } catch (error) {
-      console.error("Logout error:", error);
-    }
+  const value: AuthValue = {
+    user,
+    loading,
+    available: auth !== null,
+    logout: async () => {
+      if (auth) await signOut(auth);
+    },
+    signInWithGoogle: async () => {
+      if (auth) await signInWithPopup(auth, new GoogleAuthProvider());
+    },
   };
+  return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
+}
 
-  const signInWithGoogle = async () => {
-    const provider = new GoogleAuthProvider();
-    try {
-      await signInWithPopup(auth, provider);
-    } catch (error) {
-      console.error("Google sign-in error:", error);
-      throw error;
-    }
-  };
-
-  return (
-    <AuthContext.Provider value={{ user, loading, logout, signInWithGoogle }}>
-      {children}
-    </AuthContext.Provider>
-  );
-};
-
-export const useAuth = () => useContext(AuthContext);
+export function useAuth(): AuthValue {
+  const value = useContext(AuthContext);
+  if (!value) throw new Error("useAuth must be used inside AuthProvider");
+  return value;
+}

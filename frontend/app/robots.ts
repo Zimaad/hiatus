@@ -10,12 +10,10 @@ export default function robots(): MetadataRoute.Robots {
         '/settings',
         '/lab',
         '/api',
-        '/analyze',
-        '/analyze/*',
         '/gap-explorer',
         '/graph',
         '/library',
-        '/admin'
+        '/login'
       ],
     },
     sitemap: 'https://hiatus-three.vercel.app/sitemap.xml', 
